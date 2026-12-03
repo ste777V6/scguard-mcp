@@ -9,7 +9,7 @@ description = "Read-only MCP server for software supply-chain security triage (G
 requires-python = ">=3.10"
 dependencies = [
   "mcp==2.3.0",
-  "httpx==0.28.1",
+  "httpx==0.29.0",
 ]
 
 [project.optional-dependencies]
